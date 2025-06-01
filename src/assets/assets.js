@@ -1,5 +1,5 @@
 import modern_image from './modern_image.jpg'
-import photography_image from './photography_img.jpeg'
+import photography_image from './photography_img.jpg'
 import bg_image_1 from './bg_image_1.jpg'
 import bg_image_2 from './bg_image_2.jpg'
 import profile_img from './profile_img.jpg'
@@ -20,6 +20,7 @@ import jayani1 from './Jayani_1.jpg'
 import rayani1 from './Rayani_1.jpg'
 import rameshika1 from './Rameshika_1.jpg'
 import nipuni1 from './Nipuni_1.jpg'
+import logo_icon from './logo_icon.jpeg'
 
 
 export const assets = {
@@ -33,7 +34,9 @@ export const assets = {
   verified_icon,
   info_icon,
   upload_icon,
-  upload_area
+  upload_area,
+  logo_icon,
+  
 
 }
 

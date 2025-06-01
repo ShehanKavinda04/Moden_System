@@ -1,16 +1,28 @@
 import React from 'react'
-import { Route, Routes } from 'react-router-dom'
 import Navbar from './component/Navbar'
+import { Route, Routes } from 'react-router-dom'
+import Home from './Page/Home'
 import Footer from './component/Footer'
+import Models from './Page/Models'
+import Photography from './Page/Photography'
+import About from './Page/About'
+import Contact from './Page/Contact'
 
 const App = () => {
   return (
     <div>
       <Navbar/>
       <Routes>
-        <Route/>
+        <Route path='/' element={<Home/>} />
+        <Route path='/models' element={<Models/>} />
+        <Route path='/photography' element={<Photography/>} />
+        <Route path='/about' element={<About/>} />
+        <Route path='/contact' element={<Contact/>} />
+        
+
       </Routes>
       <Footer/>
+      
     </div>
   )
 }
