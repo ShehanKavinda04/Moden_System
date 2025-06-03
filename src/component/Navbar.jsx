@@ -28,10 +28,8 @@ const Navbar = () => {
           
           <NavLink to={'/contact'}>
             <li className='hover:border rounded-full px-3 py-2 duration-150  active:bg-indigo-400 active:text-black hover:bg-black hover:text-white border-none text-white transition-all'>CONTACT</li>
-          </NavLink>     
-          
+          </NavLink>         
         </ul>
-
       </div>
       <div>
 
