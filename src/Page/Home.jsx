@@ -1,8 +1,13 @@
-import React from 'react'
+import React, { useContext } from 'react'
+import {Modern, photographer} from '../assets/assets'
+import { useNavigate } from 'react-router-dom'
+import { AppContext } from '../context/AppContext'
 
 
 
 const Home = () => {
+  const navigate= useNavigate()
+  const {Modern} =useContext(AppContext)
  
   return (
     <div>
@@ -32,6 +37,74 @@ const Home = () => {
       </div>
       <div>
         <div>
+          <div className='flex justify-center text-3xl font-medium mt-15 '>
+            <p>TOP MODELS</p>
+          </div>
+          <div className='grid grid-cols-5 gap-30 w-320 ml-35  mt-5'>
+            {Modern.slice(0,5).map((item,index)=>(
+              <div onClick={()=>{navigator(`/ ${item._id}`); scroll(0,0)}} className='border w-60 mt-3 border-gray-400 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 ' key={index}>
+                <img className='bg-blue-50 w-60  h-85' src={item.image} alt="" />
+                <div className='p-4'>
+                  <div className=' flex items-center  gap-2 text-sm text-center text-green-500'>                  
+                    <p className='w-2 h-2 bg-green-500 rounded-full'>
+
+                    </p>
+                    <p>
+                      Available
+                    </p>     
+                                      
+                  </div>
+                  <p className='text-gray-900 text-lg font-medium'>
+                    {item.name}
+                  </p>
+                  <p className='text-gray-500 text-sm' >
+                    {item.speciality}
+                  </p>  
+                
+                </div>                
+              </div>              
+            ))}            
+
+          </div>
+          <div className='flex justify-center mb-5 mt-5' >
+            <button onClick={()=>{navigate('/Models'); scrollTo(0,0)}} className='bg-blue-50 text-gray-600 px-12 py-2 rounded-full mt-10 mb-8 cursor-pointer font-mono' >more</button>
+          </div>
+          
+        </div>
+        <div>
+          <div className='flex justify-center text-3xl font-medium'>
+            <p>TOP PHOTOGRAPHER</p>
+          </div>
+          <div className='grid grid-cols-5 gap-30 w-320 ml-35  mt-5'>
+            {photographer.slice(0,5).map((item,index)=>(
+              <div onClick={()=>{navigator(`/ ${item._id}`); scroll(0,0)}} className='border w-60 mt-3 border-gray-400 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 ' key={index}>
+                <img className='bg-blue-50 w-60  h-85' src={item.image} alt="" />
+                <div className='p-4'>
+                  <div className=' flex items-center  gap-2 text-sm text-center text-green-500'>                  
+                    <p className='w-2 h-2 bg-green-500 rounded-full'>
+
+                    </p>
+                    <p>
+                      Available
+                    </p>     
+                                      
+                  </div>
+                  <p className='text-gray-900 text-lg font-medium'>
+                    {item.name}
+                  </p>
+                  <p className='text-gray-500 text-sm' >
+                    {item.speciality}
+                  </p>  
+                
+                </div>                
+              </div>              
+            ))}
+            
+
+          </div>
+          <div className='flex justify-center mt-10' >
+            <button onClick={()=>{navigate('/Photography'); scrollTo(0,0)}} className='bg-blue-50 text-gray-600 px-12 py-2 rounded-full mt-10 mb-5 cursor-pointer font-medium' >more</button>
+          </div>     
           
         </div>
       </div>

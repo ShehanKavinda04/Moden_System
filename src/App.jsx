@@ -7,6 +7,7 @@ import Models from './Page/Models'
 import Photography from './Page/Photography'
 import About from './Page/About'
 import Contact from './Page/Contact'
+import 'bootstrap/dist/css/bootstrap.min.css';
 
 const App = () => {
   return (
