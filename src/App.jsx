@@ -8,6 +8,7 @@ import Photography from './Page/Photography'
 import About from './Page/About'
 import Contact from './Page/Contact'
 import 'bootstrap/dist/css/bootstrap.min.css';
+import Appointment from './Page/Appointment'
 
 const App = () => {
   return (
@@ -16,6 +17,8 @@ const App = () => {
       <Routes>
         <Route path='/' element={<Home/>} />
         <Route path='/models' element={<Models/>} />
+        <Route path='/appointment/:modId' element={<Appointment/>} />
+        <Route path='/models/:speciality' element={<Models/>} />
         <Route path='/photography' element={<Photography/>} />
         <Route path='/about' element={<About/>} />
         <Route path='/contact' element={<Contact/>} />

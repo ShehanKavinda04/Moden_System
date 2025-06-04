@@ -4,16 +4,16 @@ import { faFacebook, faYoutube, faTiktok, faInstagram } from '@fortawesome/free-
 
 const Footer = () => {
   return (
-    <div className='m-0'>
+    <div className='mt-5 mb-0'>
       <div className='bg-black mb-0'>
         <div className='flex flex-col items-center '>
           <div className='flex flex-col items-center'>
             <p className='text-4xl text-white font-medium'>xxxxxxxxxxxxxxxx</p>         
           </div>
-        <div className='h-0.5 w-170 bg-white mt-2' ></div>       
+        <div className='h-0.5 w-170 bg-white' ></div>       
         </div>
         
-        <div className='flex justify-center gap-23 mt-5'>
+        <div className='flex justify-center gap-23 mt-3'>
           <div>
             <p className='text-white font-medium'>Company</p>
             <ul>

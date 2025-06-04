@@ -42,7 +42,7 @@ const Home = () => {
           </div>
           <div className='grid grid-cols-5 gap-30 w-320 ml-35  mt-5'>
             {Modern.slice(0,5).map((item,index)=>(
-              <div onClick={()=>{navigator(`/ ${item._id}`); scroll(0,0)}} className='border w-60 mt-3 border-gray-400 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 ' key={index}>
+              <div onClick={()=>{navigator(`/appointment${item._id}`); scroll(0,0)}} className='border w-60 mt-3 border-gray-400 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 ' key={index}>
                 <img className='bg-blue-50 w-60  h-85' src={item.image} alt="" />
                 <div className='p-4'>
                   <div className=' flex items-center  gap-2 text-sm text-center text-green-500'>                  

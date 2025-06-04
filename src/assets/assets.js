@@ -196,7 +196,7 @@ export const Modern = [
         _id: 'pg1',
         name: 'Shehan Kavinda',
         image: Shehan,
-        speciality: 'Drama',
+        speciality: 'Event,Wedding & Party Photographe',
         experience: '4 Years',
         about: 'Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies. Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies.',
         fees: 50,
