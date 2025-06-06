@@ -10,6 +10,7 @@ import Contact from './Page/Contact'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Appointment from './Page/Appointment'
 
+
 const App = () => {
   return (
     <div>
@@ -19,7 +20,9 @@ const App = () => {
         <Route path='/models' element={<Models/>} />
         <Route path='/appointment/:modId' element={<Appointment/>} />
         <Route path='/models/:speciality' element={<Models/>} />
+        <Route path='/photography/:speciality' element={<Photography/>} />
         <Route path='/photography' element={<Photography/>} />
+        <Route path='/photography/:pgId' element={<Appointment/>} />        
         <Route path='/about' element={<About/>} />
         <Route path='/contact' element={<Contact/>} />
         

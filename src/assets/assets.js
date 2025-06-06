@@ -196,8 +196,13 @@ export const Modern = [
         _id: 'pg1',
         name: 'Shehan Kavinda',
         image: Shehan,
-        speciality: 'Event,Wedding & Party Photographe',
+        speciality: 'cinematic photography',
         experience: '4 Years',
+        images: [
+            anudi1,
+            geethma1,
+            rashmini1
+         ],
         about: 'Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies. Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies.',
         fees: 50,
         address: {
@@ -209,8 +214,12 @@ export const Modern = [
         _id: 'pg2',
         name: 'Sadheera Nanakkarya',
         image: Sadheera,
-        speciality: 'Event,Wedding & Party Photographer',        
+        speciality: 'Photographer',        
         experience: '3 Years',
+         images: [
+            rayani1,
+            nipuni1
+         ],
         about: 'Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies. Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies.',
         fees: 60,
         address: {
@@ -222,8 +231,12 @@ export const Modern = [
         _id: 'pg3',
         name: 'Dumidu Peshala',
         image: Dumidu,
-        speciality: 'Event & Party Photographer',        
+        speciality: 'cinematic photography',        
         experience: '1 Years',
+        images: [
+            rameshika1,
+            nethmi1
+         ],
         about: 'Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies. Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies.',
         fees: 30,
         address: {
@@ -235,8 +248,12 @@ export const Modern = [
         _id: 'pg4',
         name: 'Nissanka Rathnayaka',
         image: Nissanka,
-        speciality: 'Wedding & Party Photographer',        
+        speciality: 'Photographer',        
         experience: '2 Years',
+        images: [
+            jayani1,
+            pabasara1
+         ],
         about: 'Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies. Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies.',
         fees: 40,
         address: {
@@ -248,8 +265,12 @@ export const Modern = [
         _id: 'pg5',
         name: 'Supuni Liyanarachchi',
         image: Supuni,
-        speciality: 'Event,Wedding & Party Photographer',        
+        speciality: 'cinematic photography',        
         experience: '4 Years',
+        images: [
+            samadi1,
+            rithu1
+         ],
         about: 'Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies. Dr. Davis has a strong commitment to delivering comprehensive medical care, focusing on preventive medicine, early diagnosis, and effective treatment strategies.',
         fees: 50,
         address: {
