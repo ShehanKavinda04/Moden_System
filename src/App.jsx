@@ -9,6 +9,11 @@ import About from './Page/About'
 import Contact from './Page/Contact'
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Appointment from './Page/Appointment'
+import PhotographerProfile from './Page/PhotographerProfile'
+import ModelProfile from './Page/ModelProfile'
+import PhotographyEditPage from './Page/PhotographyEditPage'
+import ModelEditPage from './Page/ModelEditPage'
+
 
 
 const App = () => {
@@ -25,6 +30,12 @@ const App = () => {
         <Route path='/photography/:pgId' element={<Appointment/>} />        
         <Route path='/about' element={<About/>} />
         <Route path='/contact' element={<Contact/>} />
+        <Route path='/photographerProfile' element={<PhotographerProfile/>} />
+        <Route path='/modelProfile' element={<ModelProfile/>} />
+        <Route path='/photographyEditPage' element={<PhotographyEditPage/>} />
+        <Route path='/modelEditPage' element={<ModelEditPage/>} />
+        
+        
         
 
       </Routes>

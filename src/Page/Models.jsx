@@ -27,7 +27,7 @@ const Models = () => {
       <div>
         <p className='text-6xl font-serif text-center text-shadow-gray-600  '>MODELS</p>
       </div>
-      <p className='text-gray-600 text-xl'>Browse through the Models Category.</p>
+      <p className='text-gray-600 text-xl'>Browse through the Models <br /> Category.</p>
       <div className='flex flex-col sm:flex-row items-start gap-5 mt-4 ml-3' >           
         <button className={`py-1 px-3 rounded border text-sm transition-all sm:hidden ${showFilter ? 'bg-indigo-500 text-white': ''}`} onClick={()=>setShowFilter(prev => !prev)}>Filters</button>
           <div className={`flex-col gap-1 text-sm text-gray-600 ${showFilter ? 'flex' : 'hidden sm:flex'}`} >
