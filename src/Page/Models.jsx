@@ -25,7 +25,7 @@ const Models = () => {
   return (
     <div className='mt-8 ml-4'>
       <div>
-        <p className='text-6xl font-serif text-center text-shadow-gray-600  '>MODELS</p>
+        <p className='text-6xl font-serif text-center text-shadow-gray-600  '>MODELS</p> 
       </div>
       <p className='text-gray-600 text-xl'>Browse through the Models <br /> Category.</p>
       <div className='flex flex-col sm:flex-row items-start gap-5 mt-4 ml-3' >           

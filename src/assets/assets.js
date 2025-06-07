@@ -26,6 +26,10 @@ import Dumidu from './Dumidu.jpg'
 import Nissanka from './Nissanka.jpg'
 import Supuni from './Supuni.jpg'
 import Sadheera from './Sadheera.jpg'
+import shehan1 from './shehan1.jpg'
+import madushka from './madushka.jpg'
+import chathunika from './chathunika.jpg'
+import lakshani from './lakshani.jpg'
 
 
 export const assets = {
@@ -277,5 +281,37 @@ export const Modern = [
             line1: '57th Cross, Richmond',
             line2: 'Circle, Ring Road, London'
         }
+    }
+  ]
+
+  export const ourTeam = [
+    {
+        _id: 'meb1',
+        name: 'Ravidu Nimesh',
+        image: upload_area   
+
+    },
+    {
+        _id: 'meb2',
+        name: 'Madushka Nadishan',
+        image: madushka   
+
+    },
+    {
+        _id: 'meb3',
+        name: 'Shehan Kavinda',
+        image: shehan1   
+
+    },
+    {
+        _id: 'meb4',
+        name: 'Chathunika Rajapaksha',
+        image: chathunika
+    },
+    {
+        _id: 'meb5',
+        name: 'Chathu Lakshani',
+        image: lakshani   
+
     }
   ]

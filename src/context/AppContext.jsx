@@ -1,6 +1,6 @@
 import React from 'react'
 import { createContext } from "react";
-import { Modern, photographer } from '../assets/assets';
+import { Modern, photographer,ourTeam } from '../assets/assets';
 // eslint-disable-next-line react-refresh/only-export-components
 export const AppContext = createContext()
 
@@ -11,6 +11,7 @@ const AppContextProvider =(props)=>{
   const value ={
     Modern,
     photographer,
+    ourTeam,
     currencySymbol
   }
 

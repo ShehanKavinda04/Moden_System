@@ -1,7 +1,11 @@
-import React from 'react'
+import React, { useContext } from 'react'
 import { assets } from '../assets/assets'
+import { AppContext } from '../context/AppContext'
 
 const About = () => {
+
+  const {ourTeam} = useContext(AppContext)
+  
   return (
     <div className="font-sans text-gray-800">
       <div className="bg-gray-100 py-4 text-center">
@@ -9,21 +13,21 @@ const About = () => {
           <img className='w-[680px] h-[300px] mx-auto rounded-lg shadow-md' src={assets.bg_image_2} alt="" />
           <div className='flex flex-col items-center' >
             <div className='flex justify-center gap-5 bg-amber-400 py-3 px-1 w-[450px] h-[100px] rounded-xl'>
-              <div>
+              <div className='hover:scale-105 cursor-pointer'>
                 <p className='text-2xl font-bold font-mono'>75K</p>
                 <p>People Connected</p>
               </div>
 
               <div className='bg-black w-[0.5px] mx-0'></div>
               
-              <div>
+              <div className='hover:scale-105 cursor-pointer'>
                 <p className='text-2xl font-bold font-mono'>$80M</p>
                 <p>Capital Raised</p>
               </div>
 
               <div className='bg-black w-[0.5px] mx-0'></div>
               
-              <div>
+              <div className='hover:scale-105 cursor-pointer'>
                 <p className='text-2xl font-bold font-mono'>140</p>
                 <p>Team Members</p>
               </div>            
@@ -54,24 +58,31 @@ const About = () => {
           </div>
           
         </div>
-        <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6 text-center max-w-4xl mx-auto">
-          <div>
-            <h3 className="font-bold text-xl mb-2">Shanghai</h3>
-            <p className="text-gray-600">Data scientists and machine learning engineers work together here.</p>
+      </div>
+      <div className='bg-blue-50'>
+        <div className=" py-16 px-6 max-w-6xl mx-auto text-center">
+          <div className="text-center max-w-3xl mx-auto mb-10">
+            <p className='text-2xl font-sans font-bold'> What do we value? All sorts of <br /> things! </p>
           </div>
-          <div>
-            <h3 className="font-bold text-xl mb-2">London</h3>
-            <p className="text-gray-600">Home to our design team and AI research scientists.</p>
-          </div>
-          <div>
-            <h3 className="font-bold text-xl mb-2">Washington D.C.</h3>
-            <p className="text-gray-600">Business strategy and government relations team is based here.</p>
-          </div>
-        </div>
-        <div className="text-center mt-6">
-          <button className="bg-blue-600 text-white py-2 px-6 rounded-lg font-semibold hover:bg-blue-700 transition">See Open Positions</button>
-        </div>
+          <div className='grid grid-cols-2 md:grid-cols-3 w-200 mx-auto'>
+            {
+              ourTeam.map((item,index )=>(
 
+                <div key={index}>
+                  <img src={item.image} className="rounded-full mx-auto w-35 mb-2" alt="office1" />
+
+                  <p className="font-semibold">
+                    {item.name}
+                  </p>
+                  <p className="text-gray-500 text-sm">Team Member</p>
+                </div>
+
+              ))
+            }
+                  
+          </div>
+          
+        </div>
       </div>
         
       
