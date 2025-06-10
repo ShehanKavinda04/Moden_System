@@ -13,6 +13,7 @@ import PhotographerProfile from './Page/PhotographerProfile'
 import ModelProfile from './Page/ModelProfile'
 import PhotographyEditPage from './Page/PhotographyEditPage'
 import ModelEditPage from './Page/ModelEditPage'
+import ModelAboutPage from './Page/ModelAboutPage'
 
 
 
@@ -23,7 +24,7 @@ const App = () => {
       <Routes>
         <Route path='/' element={<Home/>} />
         <Route path='/models' element={<Models/>} />
-        <Route path='/appointment/:modId' element={<Appointment/>} />
+        <Route path='/appointment' element={<Appointment/>} />
         <Route path='/models/:speciality' element={<Models/>} />
         <Route path='/photography/:speciality' element={<Photography/>} />
         <Route path='/photography' element={<Photography/>} />
@@ -34,6 +35,7 @@ const App = () => {
         <Route path='/modelProfile' element={<ModelProfile/>} />
         <Route path='/photographyEditPage' element={<PhotographyEditPage/>} />
         <Route path='/modelEditPage' element={<ModelEditPage/>} />
+        <Route path='/modelAboutPage/:Id' element={<ModelAboutPage/>} />
         
         
         

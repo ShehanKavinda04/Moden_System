@@ -41,7 +41,7 @@ const Models = () => {
         <div className=' grid grid-cols-5 gap-4 gap-y-6 w- ml-20'>
           {
             filterMod.map((item , index)=>(
-              <div onClick={()=>navigate(`/appointment/${item._id}`)} className='border border-gray-500 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 ' key={index}>
+              <div onClick={()=>navigate(`/modelAboutPage/${item._id}`)} className='border border-gray-500 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 ' key={index}>
                 <img className='bg-blue-50 w-60  h-85' src={item.image} alt="" />
                 <div className='p-2' >
                   <div className='flex items-center gap-2 text-sm text-center text-green-500'>

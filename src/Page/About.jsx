@@ -69,7 +69,7 @@ const About = () => {
               ourTeam.map((item,index )=>(
 
                 <div key={index}>
-                  <img src={item.image} className="rounded-full mx-auto w-35 mb-2" alt="office1" />
+                  <img src={item.image} className="rounded-full mx-auto w-33 mb-2" alt="office1" />
 
                   <p className="font-semibold">
                     {item.name}

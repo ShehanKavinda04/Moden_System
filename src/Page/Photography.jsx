@@ -44,7 +44,7 @@ const Photography = () => {
         <div className='space-y-5 ml-15'>
           {filterPhog.map((item, index) => (
             <div key={item._id || index}>
-              <div onClick={() => navigate(`/appointment/${item._id}`)} className='flex flex-col md:flex-row items-center md:items-start gap-6'>
+              <div onClick={() => navigate(`/modelAboutPage/${item._id}`)} className='flex flex-col md:flex-row items-center md:items-start gap-6'>
                 <div className='border border-gray-500 w-[220px] p-[5px] rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500'>
                   <img className='bg-blue-50 w-[210px] object-cover rounded-2xl h-[250px]' src={item.image} alt="" />
                   <div className='p-2'>
@@ -58,7 +58,7 @@ const Photography = () => {
                 </div>
                 <div className='grid md:grid-cols-3 gap-4 w-full md:w-3/4'>
                   {item.images.map((img, imgIndex) => (
-                    <img onClick={() => navigate(`/appointment/${item._id}`)} key={imgIndex} className='w-full object-cover border border-gray-500 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 h-[350px]' src={img} alt={`Photo ${imgIndex + 1}`}/>
+                    <img onClick={() => navigate(`/modelAboutPage/${item._id}`)} key={imgIndex} className='w-full object-cover border border-gray-500 rounded-xl overflow-hidden cursor-pointer hover:translate-y-[10px] transition-all duration-500 h-[350px]' src={img} alt={`Photo ${imgIndex + 1}`}/>
                   ))}
                 </div>
               </div>
