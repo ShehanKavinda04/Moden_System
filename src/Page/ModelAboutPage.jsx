@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 import { assets } from '../assets/assets'
 import { useNavigate } from 'react-router-dom'
 
@@ -6,9 +6,16 @@ import { useNavigate } from 'react-router-dom'
 const ModelAboutPage = () => {
 
   const navigate = useNavigate();
+  const [comment, setComment] = useState("");
+  const [commentData,setCommentData] = useState([])
+
+
+  
+
+  console.log(commentData);
   
   return (
-    <div className='p-6 bg-white  flex flex-col gap-10'>
+    <div className='p-6 bg-white mt-[100px] flex flex-col gap-10'>
       <div className='flex justify-center  my-5 md:flex-row gap-55'>
         <div className='flex flex-col items-center gap-3'>
           <img src={assets.upload_area} alt="" />
@@ -52,10 +59,25 @@ const ModelAboutPage = () => {
               <p className='text-2xl font-sans font-medium mb-2'>Customer Reviews</p>
               <div className='text-3xl mb-3'> {"★".repeat(0) + "☆".repeat(5)}</div>
               <p className='text-2xl font-sans font-medium mb-2'>Comment</p>
-              <textarea className='border-1 border-gray-400 w-[350px] h-[140px] rounded-xl p-2' placeholder='your comment'></textarea>
+              <textarea onChange={(e)=>{
+                e.preventDefault();
+                setComment(preComment => ({
+                  ...preComment,
+                  comment: e.target.value
+                }));
+              }}  className='border-1 border-gray-400 w-[350px] h-[140px] rounded-xl p-2' placeholder='your comment'></textarea>
             </div>
             <div className='flex justify-end mt-4'>
-              <button className='border bg-green-600 font-medium hover:bg-green-800 hover:text-gray-100 hover:scale-105 transition-full duration-75 rounded h-[30px] w-[125px]'>Submit</button>
+              <button className='border bg-green-600 font-medium hover:bg-green-800 hover:text-gray-100 hover:scale-105 transition-full duration-75 rounded h-[30px] w-[125px]' onClick={()=>{
+                setCommentData((pre)=>{
+                  return[
+                    ...pre,{
+                      comment:comment
+                    }
+                  ];                  
+                });
+                setComment((pre)=>(pre.length>0? "" : pre));
+              }} >Submit</button>
             </div>
             
           </div>

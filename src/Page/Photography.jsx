@@ -22,14 +22,14 @@ const Photography = () => {
   }, [photographer, speciality]);
 
   return (
-    <div className='min-h-screen mb-5 ml-4 bg-white'>
-      <div className="text-center mt-5">
+    <div className='min-h-screen ml-4 mb-15 bg-white'>
+      <div className="text-center mt-30 mb-10">
         <p className='text-6xl font-serif text-center text-shadow-gray-600'>PHOTOGRAPHERS</p>
       </div>
-      <p className='text-gray-600 text-xl mt-5 ml-2'>
+      <p className='text-gray-600 fixed text-xl mb-5 ml-2'>
         Browse through the Photographers <br /> Category.
       </p>
-      <div className='flex flex-col sm:flex-row items-start gap-5 mt-4 ml-3'>
+      <div className='flex fixed flex-col sm:flex-row items-start gap-5 mt-20 ml-3'>
         <button className={`py-1 px-3 rounded border text-sm transition-all sm:hidden ${showFilter ? 'bg-indigo-500 text-white' : ''}`} onClick={() => setShowFilter(prev => !prev)}>
           Filters
         </button>
@@ -41,6 +41,9 @@ const Photography = () => {
             Photographer
           </p>
         </div>
+      </div>
+      <div className='flex flex-col sm:flex-row items-start gap-5 mt-20 ml-75'>
+        
         <div className='space-y-5 ml-15'>
           {filterPhog.map((item, index) => (
             <div key={item._id || index}>

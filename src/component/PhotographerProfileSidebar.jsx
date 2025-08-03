@@ -1,8 +1,10 @@
 import React from 'react'
 import { assets } from '../assets/assets'
+import { useNavigate } from 'react-router-dom'
 
 
 const PhotographerProfile = () => {
+  const navigate = useNavigate()
   return (
     <div className='flex'>
       <div className='w-[215px] bg-black h-[100] '>
@@ -50,7 +52,7 @@ const PhotographerProfile = () => {
           <p className='text-gray-300 mb-0 mt-2'>xxxxxxxxxx </p>
         </div>
         <div className='flex justify-end mr-2 mt-8'>
-          <button className='text-gray-300 mb-0 px-5 py-1 rounded cursor-pointer bg-indigo-400 mt-2 hover:scale-105 hover:bg-indigo-500 transition-all duration-100'>Edit</button>
+          <button onClick={()=>navigate('/photographyEditPage')}  className='text-gray-300 mb-0 px-5 py-1 rounded cursor-pointer bg-indigo-400 mt-2 hover:scale-105 hover:bg-indigo-500 transition-all duration-100'>Edit</button>
         </div>
         
       </div>

@@ -32,7 +32,7 @@ const ModelEditPage = () => {
             </div>
             
           </div>
-          <div className="flex-1 p-6">    
+          <div className="flex-1 p-6 mt-20">    
             <div className="grid grid-cols-5 ml-5 gap-5">
               {[...Array(6)].map((_, index) => (
                 <div key={index} className="bg-white p-2 w-[255px] h-[400px] hover:scale-105 cursor-pointer rounded shadow text-center">

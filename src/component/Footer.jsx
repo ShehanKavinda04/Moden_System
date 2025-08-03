@@ -8,7 +8,7 @@ const Footer = () => {
       <div className='bg-black mb-0'>
         <div className='flex flex-col items-center '>
           <div className='flex flex-col items-center'>
-            <p className='text-4xl text-white font-medium'>xxxxxxxxxxxxxxxx</p>         
+            <p className='text-4xl text-white font-medium'>Models Banking </p>         
           </div>
         <div className='h-0.5 w-170 bg-white' ></div>       
         </div>

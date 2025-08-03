@@ -14,12 +14,13 @@ import ModelProfile from './Page/ModelProfile'
 import PhotographyEditPage from './Page/PhotographyEditPage'
 import ModelEditPage from './Page/ModelEditPage'
 import ModelAboutPage from './Page/ModelAboutPage'
+import CreatePhotographyPage from './Page/CreatePhotographyPage'
 
 
 
 const App = () => {
   return (
-    <div>
+    <div className='m-0'>
       <Navbar/>
       <Routes>
         <Route path='/' element={<Home/>} />
@@ -35,7 +36,9 @@ const App = () => {
         <Route path='/modelProfile' element={<ModelProfile/>} />
         <Route path='/photographyEditPage' element={<PhotographyEditPage/>} />
         <Route path='/modelEditPage' element={<ModelEditPage/>} />
-        <Route path='/modelAboutPage/:Id' element={<ModelAboutPage/>} />
+        <Route path='/modelAboutPage/:Id' element={<ModelAboutPage/>} />     
+        
+        <Route path='/createPhotographyPage' element={<CreatePhotographyPage/>} />          
         
         
         

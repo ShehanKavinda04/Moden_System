@@ -7,7 +7,7 @@ const About = () => {
   const {ourTeam} = useContext(AppContext)
   
   return (
-    <div className="font-sans text-gray-800">
+    <div className="font-sans mt-[110px] text-gray-800">
       <div className="bg-gray-100 py-4 text-center">
         <div className="max-w-6xl mx-auto px-4">
           <img className='w-[680px] h-[300px] mx-auto rounded-lg shadow-md' src={assets.bg_image_2} alt="" />
