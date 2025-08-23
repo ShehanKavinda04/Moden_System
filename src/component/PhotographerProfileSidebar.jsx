@@ -6,9 +6,9 @@ import { useNavigate } from 'react-router-dom'
 const PhotographerProfile = () => {
   const navigate = useNavigate()
   return (
-    <div className='flex'>
-      <div className='w-[215px] bg-black h-[100] '>
-        <div className='flex flex-col mb-2 px-2 text-center'>
+    <div className='flex '>
+      <div className='w-[215px] bg-black mt-1 h-screen '>
+        <div className='flex flex-col mb-2 px-2 text-center mt-[80px]'>
           <div className='flex justify-center mt-3' >
             <img className='w-30 rounded-full' src={assets.profile_img} alt="" />
           </div>
@@ -56,25 +56,27 @@ const PhotographerProfile = () => {
         </div>
         
       </div>
-      <div className="flex-1 p-6">
-        <div className="flex justify-end mb-4">
-          <button className="border px-4 py-2 rounded hover:bg-gray-200">
-            + Create
-          </button>
-        </div>
+      <div className='mt-1 h-screen w-full'>
+        <div className="flex-1 p-6 ">
+          <div className="flex justify-end mb-4">
+            <button className="border px-4 py-2 rounded hover:bg-gray-200">
+              + Create
+            </button>
+          </div>
 
-        <div className="grid grid-cols-5 ml-5 gap-5">
-          {[...Array(6)].map((_, index) => (
-            <div key={index} className="bg-white p-2 w-[235px] h-[420px] hover:scale-105 cursor-pointer rounded shadow text-center">
-              <div className="w-[220px] h-[305px] bg-gray-300 mb-4"></div>
-              <p className="font-medium">Customer Reviews</p>
-              <div className="text-yellow-500 mt-2">
-                {"★".repeat(0) + "☆".repeat(5)}
+          <div className="grid grid-cols-5 ml-5 gap-5 object-contain">
+            {[...Array(6)].map((_, index) => (
+              <div key={index} className="bg-white p-2 w-[235px] h-[420px] hover:scale-105 cursor-pointer rounded shadow text-center">
+                <div className="w-[220px] h-[305px] bg-gray-300 mb-4"></div>
+                <p className="font-medium">Customer Reviews</p>
+                <div className="text-yellow-500 mt-2">
+                  {"★".repeat(0) + "☆".repeat(5)}
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
-      </div> 
+            ))}
+          </div>
+        </div> 
+      </div>
       
     </div>
   )

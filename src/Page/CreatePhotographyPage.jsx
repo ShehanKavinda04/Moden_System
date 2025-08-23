@@ -13,10 +13,26 @@ const CreatePhotographyPage = () => {
 
   const [myData,setMyData]= useState([]);
   const[submit,setSubmit]=useState(0);
+
+  const [selectedImages,setSelectedImage] = useState ([])
+
+  const onSelectedFile =(e)=>{
+    const selectedFile = e.target.files;
+    const selectedImageArray = Array.from(selectedFile);
+
+    const imageArray= selectedImageArray.map((file)=>{
+      return URL.createObjectURL(file);
+    });
+
+    setSelectedImage((pre)=>pre.concat(imageArray));
+
+  }
   
   useEffect(()=>{
     clickHandler();
+    alert("created sucsusfull ");
     console.log(myData)
+    console.log(selectedImages)
 
   // eslint-disable-next-line react-hooks/exhaustive-deps
   },[submit])
@@ -50,15 +66,11 @@ const CreatePhotographyPage = () => {
       cameraDetails: ''
     }) : preData))  
     
-    
-    
   }
-
   
- 
-
   return (
     <div className='flex'>
+      {/*-------------------- said bar information section ----------------------------  */}
       <div className='w-[215px] bg-black h-[100] '>
         <div className='flex flex-col mb-2 px-2 mt-20 text-center mt'>              
           <p className='text-gray-50 mb-1 mt-4 text-xl'> Models </p>
@@ -104,20 +116,40 @@ const CreatePhotographyPage = () => {
           }}/>
         </div>
 
+        {/* ----------------------------------------- All data submitted to submit button -------------------------------------- */}
+
         <div className='mt-20 justify-items-center'>
-          <button onClick={()=> setSubmit((pre)=>(pre===0? 1 : 0)
+          <button onClick={()=> setSubmit((pre)=>(pre!==0? 0 : 1)
             )}  className='text-white flex bg-green-600 mb-0 px-15 py-1 rounded cursor-pointe mt-2 hover:scale-105 hover:bg-green-500 transition-all duration-100'
           >Submit</button>
         </div>
         
       </div>
-      <div className="flex-1 p-6 mt-20">  <input type="file" />  
-        <div className="grid grid-cols-5 ml-3 gap-5">          
-          {[...Array(6)].map((_, index) => (
-            <div key={index} className="bg-white p-2 w-[255px] h-[400px] hover:scale-105 cursor-pointer rounded shadow text-center">
-              <div className="w-[240px] h-[380px] bg-gray-300 mb-4"> </div>              
-            </div>
-          ))}
+      {/* ----------------------------------- body image add card section ------------------------------------- */}
+      <div className='ml-[20px] mt-[100px]' >
+        <label className=' py-2 px-3 cursor-pointer rounded-2xl bg-yellow-500 font-medium'>
+          <span className='text-xl' >+</span>ADD Image
+          <input className='hidden' type='file' onChange={onSelectedFile} name='image' multiple accept='image/png , image/jpeg , image/web'/>
+        </label>
+        <div className='grid grid-cols-5 gap-7 mt-3 ml-[45px] '>
+          {
+            selectedImages && selectedImages.map((image, index)=>{
+              return (
+                <div key={image}>
+                  <div className='w-[255px] flex flex-col items-center gap-3'>
+                    <div className='flex flex-col items-end gap-4'>
+                      <img className='w-full object-center ' src={image} alt="uploadImage" />
+                      <button className='py-1 px-4 rounded font-medium text-amber-50 bg-red-700 cursor-pointer' onClick={()=>setSelectedImage(selectedImages.filter((e)=>e !== image))}>Delete</button>
+                    </div>
+                    <div>
+                      <p className='text-xl'>{index + 1}</p>
+                    </div>
+                  </div>
+                </div>
+              )
+            })
+          }
+
         </div>
       </div> 
       

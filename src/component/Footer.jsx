@@ -4,7 +4,7 @@ import { faFacebook, faYoutube, faTiktok, faInstagram } from '@fortawesome/free-
 
 const Footer = () => {
   return (
-    <div className='mt-0 mb-0'>
+    <div className='mt-0 mb-0 '>
       <div className='bg-black mb-0'>
         <div className='flex flex-col items-center '>
           <div className='flex flex-col items-center'>
