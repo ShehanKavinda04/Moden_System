@@ -119,7 +119,7 @@ const CreatePhotographyPage = () => {
         {/* ----------------------------------------- All data submitted to submit button -------------------------------------- */}
 
         <div className='mt-20 justify-items-center'>
-          <button onClick={()=> setSubmit((pre)=>(pre!==0? 0 : 1)
+          <button onClick={()=> setSubmit((pre)=>(pre===0? 1 : 0)
             )}  className='text-white flex bg-green-600 mb-0 px-15 py-1 rounded cursor-pointe mt-2 hover:scale-105 hover:bg-green-500 transition-all duration-100'
           >Submit</button>
         </div>
