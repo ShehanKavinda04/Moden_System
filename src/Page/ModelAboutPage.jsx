@@ -122,11 +122,9 @@ const ModelAboutPage = () => {
               </div>
               <p className='text-justify mt-3'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, voluptatum.</p>
             </div>
-          </div>
-          
+          </div>          
         </div>
       </div>
-      
     </div>
   )
 }
